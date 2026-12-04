@@ -1,0 +1,13 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+autogen-agentchat>=0.7.5
+autogen-ext[openai]>=0.7.5
+autogen-core>=0.7.5
+httpx>=0.25.2
+pydantic>=2.9.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.1
+gTTS>=2.5.4
+pyttsx3>=2.99
+sse-starlette>=2.1.0
+pytest>=8.0.0
