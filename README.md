@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Code Roast Battle
 
 Paste any GitHub repository and watch two **AutoGen** AI agents with clashing personalities roast your code, argue with each other in real time, speak their roasts aloud via Text-to-Speech, and propose concrete before/after fixes—while the audience submits repos to the queue and votes for the best roast.
@@ -54,3 +55,6 @@ npm run dev
 ```
 
 Open `http://localhost:5173`. Vite proxies `/api/*` requests directly to `http://127.0.0.1:8000`.
+=======
+# ai-repo-roast
+>>>>>>> 0d9705027695f982f353974c7715beba01d39b9f
